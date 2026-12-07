@@ -161,7 +161,7 @@
     "@typescript-eslint/eslint-plugin": "^8.65.0",
     "@typescript-eslint/parser": "^8.65.0",
     "assert-helpers": "^11.4.0",
-    "eslint": "^8.54.0",
+    "eslint": "^10.16.0",
     "eslint-config-bevry": "^5.0.0",
     "eslint-config-prettier": "^9.0.0",
     "eslint-plugin-prettier": "^5.0.1",
